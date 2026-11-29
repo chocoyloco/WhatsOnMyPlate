@@ -8130,6 +8130,26 @@
     "checked": "2026-09-22",
     "v": 4
   },
+  "Corn": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 100,
+    "low": {
+      "cal": 70,
+      "protein": 2,
+      "carbs": 15,
+      "fat": 1
+    },
+    "high": {
+      "cal": 90,
+      "protein": 3,
+      "carbs": 18,
+      "fat": 2
+    },
+    "needs_review": false,
+    "checked": "2026-11-29",
+    "v": 4
+  },
   "Corn Kernals": {
     "kind": "dish",
     "portion": "1 scoop",
@@ -18065,6 +18085,26 @@
     "checked": "2026-10-08",
     "v": 4
   },
+  "New England Clam Chowder with Bacon (available at 2pm)": {
+    "kind": "dish",
+    "portion": "1 cup",
+    "grams": 240,
+    "low": {
+      "cal": 200,
+      "protein": 12,
+      "carbs": 16,
+      "fat": 10
+    },
+    "high": {
+      "cal": 280,
+      "protein": 15,
+      "carbs": 20,
+      "fat": 16
+    },
+    "needs_review": false,
+    "checked": "2026-11-29",
+    "v": 4
+  },
   "New Orleans Seafood Boil with Shrimp, Mussels, Corn, and Potatoes": {
     "kind": "dish",
     "portion": "1 scoop",
@@ -22714,6 +22754,26 @@
     },
     "needs_review": false,
     "checked": "2026-11-17",
+    "v": 4
+  },
+  "Roasted Pork with Pineapple Salsa": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 150,
+    "low": {
+      "cal": 220,
+      "protein": 28,
+      "carbs": 8,
+      "fat": 9
+    },
+    "high": {
+      "cal": 280,
+      "protein": 32,
+      "carbs": 12,
+      "fat": 13
+    },
+    "needs_review": false,
+    "checked": "2026-11-29",
     "v": 4
   },
   "Roasted Potato Medley": {
