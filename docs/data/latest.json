@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "updated": "2026-12-07T18:55:21.813769-08:00",
+  "date": "2026-12-08",
+  "updated": "2026-12-08T16:01:05.483228-08:00",
   "halls": [
     {
       "code": "evk",
@@ -128,14 +128,6 @@
                   ]
                 },
                 {
-                  "name": "Grape Jelly",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
                   "name": "Butter Balls",
                   "allergens": [
                     "dairy"
@@ -146,8 +138,18 @@
                   ]
                 },
                 {
-                  "name": "Berrylicious Smoothie",
+                  "name": "Grape Jelly",
                   "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Overnight Oats",
+                  "allergens": [
+                    "gluten"
+                  ],
                   "tags": [
                     "halal-ingredients",
                     "vegan"
@@ -159,27 +161,26 @@
               "station": "Hot Line",
               "items": [
                 {
-                  "name": "Plant Based Fried Tofu Benedict",
+                  "name": "Veggie Chorizo, Potato, and Plant Based Cheese Burrito",
                   "allergens": [
-                    "sesame",
                     "soy",
                     "gluten"
                   ],
                   "tags": [
+                    "halal-ingredients",
                     "vegan"
                   ]
                 },
                 {
-                  "name": "Fruity Pebbles Pancakes",
+                  "name": "Pork Chorizo, Egg  and Cheese Quesadilla",
                   "allergens": [
                     "dairy",
                     "eggs",
+                    "pork",
                     "soy",
                     "gluten"
                   ],
-                  "tags": [
-                    "vegetarian"
-                  ]
+                  "tags": []
                 },
                 {
                   "name": "Scrambled Eggs",
@@ -202,9 +203,12 @@
                   ]
                 },
                 {
-                  "name": "Crispy Fried Sweet Potato Tater Tots",
-                  "allergens": [],
+                  "name": "Griddled Papas a la Mexicana",
+                  "allergens": [
+                    "soy"
+                  ],
                   "tags": [
+                    "halal-ingredients",
                     "vegan"
                   ]
                 },
@@ -216,8 +220,18 @@
                   ]
                 },
                 {
-                  "name": "Turkey Bacon",
-                  "allergens": [],
+                  "name": "Bacon",
+                  "allergens": [
+                    "pork"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Beef and Pork Polish Kielbasa Sausage",
+                  "allergens": [
+                    "pork",
+                    "soy"
+                  ],
                   "tags": []
                 }
               ]
@@ -239,41 +253,33 @@
                   ]
                 },
                 {
-                  "name": "Napa Cabbage Slaw with Edamame and Miso Dressing",
+                  "name": "Chipotle, Pepper, and Cilantro Pasta Salad",
                   "allergens": [
-                    "sesame",
-                    "soy"
+                    "soy",
+                    "gluten"
                   ],
                   "tags": [
+                    "halal-ingredients",
                     "vegan"
                   ]
                 },
                 {
-                  "name": "Seaweed Salad",
+                  "name": "Beef Albondigas Soup",
                   "allergens": [
-                    "not-analyzed"
+                    "eggs",
+                    "soy",
+                    "gluten"
                   ],
                   "tags": []
                 },
                 {
-                  "name": "Miso Soup with Tofu",
+                  "name": "Southwestern Corn Chowder",
                   "allergens": [
-                    "sesame",
-                    "soy"
+                    "dairy"
                   ],
                   "tags": [
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Thai Tom Yum Soup with Shrimp",
-                  "allergens": [
-                    "fish",
-                    "shellfish",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients"
+                    "halal-ingredients",
+                    "vegetarian"
                   ]
                 }
               ]
@@ -282,34 +288,31 @@
               "station": "Hot Line",
               "items": [
                 {
-                  "name": "Fried Pineapple BBQ Tofu",
+                  "name": "Veggie Chorizo and Quinoa Skillet",
                   "allergens": [
                     "soy"
                   ],
                   "tags": [
+                    "halal-ingredients",
                     "vegan"
                   ]
                 },
                 {
-                  "name": "Roasted Mahi Mahi with Mango Salsa",
-                  "allergens": [
-                    "fish"
-                  ],
+                  "name": "Roasted Cilantro Lime Glazed Chicken",
+                  "allergens": [],
                   "tags": [
                     "halal-ingredients"
                   ]
                 },
                 {
-                  "name": "Grilled Huli Huli Chicken",
+                  "name": "Cochinita Pibil",
                   "allergens": [
-                    "soy"
+                    "pork"
                   ],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
+                  "tags": []
                 },
                 {
-                  "name": "Hawaiian Baked Beans with Pineapple",
+                  "name": "Braised Pinto Beans",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients",
@@ -317,18 +320,7 @@
                   ]
                 },
                 {
-                  "name": "Sesame Soy Stir Fried Veggies",
-                  "allergens": [
-                    "sesame",
-                    "soy"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Steamed Green Beans",
+                  "name": "Steamed Lima Bean and Vegetable Medley",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients",
@@ -336,9 +328,26 @@
                   ]
                 },
                 {
-                  "name": "Coconut Mashed Okinawan Sweet Potatoes",
+                  "name": "Corn on the Cob",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Cilantro Lime Rice",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Pasta with Poblano Cream Sauce",
                   "allergens": [
-                    "dairy"
+                    "dairy",
+                    "gluten"
                   ],
                   "tags": [
                     "halal-ingredients",
@@ -346,93 +355,56 @@
                   ]
                 },
                 {
-                  "name": "Sesame Fried Rice",
+                  "name": "Street Corn Pizza with Chipotle Aioli and Cotija",
                   "allergens": [
-                    "sesame",
-                    "soy"
+                    "dairy",
+                    "soy",
+                    "gluten"
                   ],
                   "tags": [
-                    "halal-ingredients",
-                    "vegan"
+                    "vegetarian"
                   ]
                 },
                 {
-                  "name": "Rice Noodles",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Huli Huli Sauce",
+                  "name": "Chicken Al Pastor Pizza",
                   "allergens": [
-                    "soy"
+                    "dairy",
+                    "soy",
+                    "gluten"
                   ],
                   "tags": [
-                    "halal-ingredients",
-                    "vegan"
+                    "halal-ingredients"
                   ]
                 },
                 {
-                  "name": "Daily Grill Specials (including Veggie Burgers)",
+                  "name": "Daily Grill Specials (including Veggie Burgers and Halal Beef Burgers)",
                   "allergens": [
                     "not-analyzed"
                   ],
                   "tags": []
                 },
                 {
-                  "name": "Jalapeno, Red Onion and Cilantro Pizza",
-                  "allergens": [
-                    "dairy",
-                    "soy",
-                    "gluten"
-                  ],
+                  "name": "Corn Tortillas",
+                  "allergens": [],
                   "tags": [
                     "halal-ingredients",
-                    "vegetarian"
+                    "vegan"
                   ]
                 },
                 {
-                  "name": "Tandoori Chicken Pizza",
-                  "allergens": [
-                    "dairy",
-                    "soy",
-                    "gluten"
-                  ],
+                  "name": "Chicken Asada",
+                  "allergens": [],
                   "tags": [
                     "halal-ingredients"
                   ]
                 },
                 {
-                  "name": "Fried Veggie Chik'n Nuggets",
-                  "allergens": [
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Fried BBQ Chicken Wings",
+                  "name": "Street Taco Bar Beef Carne Asada",
                   "allergens": [],
                   "tags": []
                 },
                 {
-                  "name": "Spicy Honey Fried Chicken Wings",
-                  "allergens": [],
-                  "tags": []
-                },
-                {
-                  "name": "Fried Buffalo Chicken Wings",
-                  "allergens": [
-                    "soy"
-                  ],
-                  "tags": []
-                },
-                {
-                  "name": "Carrot Sticks",
+                  "name": "Street Taco Slaw",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients",
@@ -440,7 +412,7 @@
                   ]
                 },
                 {
-                  "name": "Celery Sticks",
+                  "name": "Chopped Cilantro and Onion",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients",
@@ -448,24 +420,46 @@
                   ]
                 },
                 {
-                  "name": "Blue Cheese Dressing",
-                  "allergens": [
-                    "dairy",
-                    "eggs",
-                    "soy"
-                  ],
+                  "name": "Lime Wedges",
+                  "allergens": [],
                   "tags": [
-                    "vegetarian"
+                    "halal-ingredients",
+                    "vegan"
                   ]
                 },
                 {
-                  "name": "Ranch Dressing",
+                  "name": "Spicy Salsa Verde",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Jackfruit Carnitas",
                   "allergens": [
-                    "dairy",
-                    "eggs",
                     "soy"
                   ],
                   "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Spicy Salsa Molcajete",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Avocado Crema",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
                     "vegetarian"
                   ]
                 }
@@ -488,41 +482,33 @@
                   ]
                 },
                 {
-                  "name": "Napa Cabbage Slaw with Edamame and Miso Dressing",
+                  "name": "Chipotle, Pepper, and Cilantro Pasta Salad",
                   "allergens": [
-                    "sesame",
-                    "soy"
+                    "soy",
+                    "gluten"
                   ],
                   "tags": [
+                    "halal-ingredients",
                     "vegan"
                   ]
                 },
                 {
-                  "name": "Seaweed Salad",
+                  "name": "Beef Albondigas Soup",
                   "allergens": [
-                    "not-analyzed"
+                    "eggs",
+                    "soy",
+                    "gluten"
                   ],
                   "tags": []
                 },
                 {
-                  "name": "Miso Soup with Tofu",
+                  "name": "Southwestern Corn Chowder",
                   "allergens": [
-                    "sesame",
-                    "soy"
+                    "dairy"
                   ],
                   "tags": [
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Thai Tom Yum Soup with Shrimp",
-                  "allergens": [
-                    "fish",
-                    "shellfish",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients"
+                    "halal-ingredients",
+                    "vegetarian"
                   ]
                 }
               ]
@@ -531,10 +517,9 @@
               "station": "Hot Line",
               "items": [
                 {
-                  "name": "Yellow Thai Coconut Curried Beyond Tips",
+                  "name": "Tofu Cacciatore",
                   "allergens": [
-                    "soy",
-                    "gluten"
+                    "soy"
                   ],
                   "tags": [
                     "halal-ingredients",
@@ -542,17 +527,16 @@
                   ]
                 },
                 {
-                  "name": "Roasted Tandoori Spiced Chicken",
-                  "allergens": [
-                    "dairy"
-                  ],
+                  "name": "Roasted Beef with Tomato Bruschetta",
+                  "allergens": [],
                   "tags": [
                     "halal-ingredients"
                   ]
                 },
                 {
-                  "name": "Roasted Mahi Mahi with Mango Salsa",
+                  "name": "Baked Swai with Lemon Garlic Butter",
                   "allergens": [
+                    "dairy",
                     "fish"
                   ],
                   "tags": [
@@ -560,89 +544,51 @@
                   ]
                 },
                 {
-                  "name": "Thai Coconut Curry Shrimp",
+                  "name": "Braised Pinto Beans",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Rosated Brussels Sprouts with Golden Raisins and Shallots",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Italian Roasted Veggie Medley",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Confetti Rice",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Roasted Parmesan and Herb Potato Wedges",
                   "allergens": [
-                    "shellfish"
-                  ],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
-                },
-                {
-                  "name": "Steamed Broccoli",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Yucca Fries",
-                  "allergens": [],
-                  "tags": [
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Hawaiian Baked Beans with Pineapple",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Sauteed Sweet Chile Bok Choy",
-                  "allergens": [
-                    "soy"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Steamed White Rice",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Rice Noodles",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Huli Huli Sauce",
-                  "allergens": [
-                    "soy"
+                    "dairy"
                   ],
                   "tags": [
                     "halal-ingredients",
-                    "vegan"
+                    "vegetarian"
                   ]
                 },
                 {
-                  "name": "Tandoori Chicken Pizza",
+                  "name": "Pasta with Poblano Cream Sauce",
                   "allergens": [
                     "dairy",
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
-                },
-                {
-                  "name": "Jalapeno, Red Onion and Cilantro Pizza",
-                  "allergens": [
-                    "dairy",
-                    "soy",
                     "gluten"
                   ],
                   "tags": [
@@ -651,41 +597,58 @@
                   ]
                 },
                 {
-                  "name": "Daily Grill Specials (including Veggie Burgers)",
+                  "name": "Street Corn Pizza with Chipotle Aioli and Cotija",
+                  "allergens": [
+                    "dairy",
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Chicken Al Pastor Pizza",
+                  "allergens": [
+                    "dairy",
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": [
+                    "halal-ingredients"
+                  ]
+                },
+                {
+                  "name": "Daily Grill Specials (including Veggie Burgers and Halal Beef Burgers)",
                   "allergens": [
                     "not-analyzed"
                   ],
                   "tags": []
                 },
                 {
-                  "name": "Fried Veggie Chik'n Nuggets",
+                  "name": "Jackfruit Carnitas",
                   "allergens": [
-                    "soy",
-                    "gluten"
+                    "soy"
                   ],
                   "tags": [
+                    "halal-ingredients",
                     "vegan"
                   ]
                 },
                 {
-                  "name": "Spicy Honey Fried Chicken Wings",
+                  "name": "Chicken Asada",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients"
+                  ]
+                },
+                {
+                  "name": "Street Taco Bar Beef Carne Asada",
                   "allergens": [],
                   "tags": []
                 },
                 {
-                  "name": "Fried Buffalo Chicken Wings",
-                  "allergens": [
-                    "soy"
-                  ],
-                  "tags": []
-                },
-                {
-                  "name": "Fried BBQ Chicken Wings",
-                  "allergens": [],
-                  "tags": []
-                },
-                {
-                  "name": "Carrot Sticks",
+                  "name": "Chopped Cilantro and Onion",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients",
@@ -693,7 +656,7 @@
                   ]
                 },
                 {
-                  "name": "Celery Sticks",
+                  "name": "Street Taco Slaw",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients",
@@ -701,24 +664,36 @@
                   ]
                 },
                 {
-                  "name": "Blue Cheese Dressing",
-                  "allergens": [
-                    "dairy",
-                    "eggs",
-                    "soy"
-                  ],
+                  "name": "Lime Wedges",
+                  "allergens": [],
                   "tags": [
-                    "vegetarian"
+                    "halal-ingredients",
+                    "vegan"
                   ]
                 },
                 {
-                  "name": "Ranch Dressing",
+                  "name": "Spicy Salsa Molcajete",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Spicy Salsa Verde",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Avocado Crema",
                   "allergens": [
-                    "dairy",
-                    "eggs",
-                    "soy"
+                    "dairy"
                   ],
                   "tags": [
+                    "halal-ingredients",
                     "vegetarian"
                   ]
                 }
@@ -735,87 +710,6 @@
         {
           "meal": "Breakfast",
           "stations": [
-            {
-              "station": "Eurasia",
-              "items": [
-                {
-                  "name": "Chickpea, Vegetable and Quinoa Scramble",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Biscoff Cookie Pancakes",
-                  "allergens": [
-                    "dairy",
-                    "eggs",
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Scrambled Eggs",
-                  "allergens": [
-                    "eggs"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Boiled Eggs",
-                  "allergens": [
-                    "eggs"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Crispy Fire Roasted Seasoned Potatoes",
-                  "allergens": [
-                    "soy"
-                  ],
-                  "tags": [
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Chicken Sausage Link",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
-                },
-                {
-                  "name": "Chicken Mango Sausage",
-                  "allergens": [],
-                  "tags": []
-                },
-                {
-                  "name": "Turkey Bacon",
-                  "allergens": [],
-                  "tags": []
-                },
-                {
-                  "name": "Oatmeal",
-                  "allergens": [
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                }
-              ]
-            },
             {
               "station": "Bistro",
               "items": [
@@ -864,6 +758,28 @@
                   "tags": []
                 },
                 {
+                  "name": "Chopped Ham",
+                  "allergens": [
+                    "pork"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Chopped Bacon",
+                  "allergens": [
+                    "pork"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Pork Chorizo",
+                  "allergens": [
+                    "pork",
+                    "soy"
+                  ],
+                  "tags": []
+                },
+                {
                   "name": "Chopped Bell Peppers",
                   "allergens": [],
                   "tags": [
@@ -889,6 +805,14 @@
                 },
                 {
                   "name": "Sliced Mushrooms",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Spinach",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients",
@@ -932,6 +856,116 @@
                 {
                   "name": "Spicy Salsa Molcajete",
                   "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                }
+              ]
+            },
+            {
+              "station": "Americana",
+              "items": [
+                {
+                  "name": "Assorted Muffins",
+                  "allergens": [
+                    "dairy",
+                    "eggs",
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Assorted Breakfast Flaky Pastries",
+                  "allergens": [
+                    "dairy",
+                    "eggs",
+                    "gluten"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                }
+              ]
+            },
+            {
+              "station": "Eurasia",
+              "items": [
+                {
+                  "name": "Sourdough French Toast with Strawberries",
+                  "allergens": [
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": [
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Breakfast Grilled Cheese Sandwich with Ham",
+                  "allergens": [
+                    "dairy",
+                    "eggs",
+                    "pork",
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Scrambled Eggs",
+                  "allergens": [
+                    "eggs"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Boiled Eggs",
+                  "allergens": [
+                    "eggs"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Crispy Fried Breakfast Potato Medley",
+                  "allergens": [],
+                  "tags": [
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Chicken Sausage Link",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients"
+                  ]
+                },
+                {
+                  "name": "Turkey Maple Sausage Links",
+                  "allergens": [],
+                  "tags": []
+                },
+                {
+                  "name": "Bacon",
+                  "allergens": [
+                    "pork"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Oatmeal",
+                  "allergens": [
+                    "gluten"
+                  ],
                   "tags": [
                     "halal-ingredients",
                     "vegan"
@@ -1008,6 +1042,16 @@
                   ]
                 },
                 {
+                  "name": "Plain Greek Yogurt",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                },
+                {
                   "name": "Strawberry Yogurt",
                   "allergens": [
                     "dairy"
@@ -1069,34 +1113,6 @@
                   ]
                 }
               ]
-            },
-            {
-              "station": "Americana",
-              "items": [
-                {
-                  "name": "Assorted Muffins",
-                  "allergens": [
-                    "dairy",
-                    "eggs",
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Assorted Breakfast Flaky Pastries",
-                  "allergens": [
-                    "dairy",
-                    "eggs",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                }
-              ]
             }
           ]
         },
@@ -1115,6 +1131,15 @@
                   ]
                 },
                 {
+                  "name": "Chopped Salad with Parmesan and Red Wine Vinaigrette",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
                   "name": "Surimi Crab Salad",
                   "allergens": [
                     "dairy",
@@ -1140,23 +1165,22 @@
                   ]
                 },
                 {
-                  "name": "Buffalo Chicken Pizza",
+                  "name": "Pepperoni Pizza",
                   "allergens": [
                     "dairy",
+                    "pork",
                     "soy",
                     "gluten"
                   ],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
+                  "tags": []
                 }
               ]
             },
             {
-              "station": "Bistro",
+              "station": "Eurasia",
               "items": [
                 {
-                  "name": "Yellow Curry Tofu",
+                  "name": "Cajun Spiced Tofu",
                   "allergens": [
                     "soy"
                   ],
@@ -1166,24 +1190,18 @@
                   ]
                 },
                 {
-                  "name": "Fried Chicken Katsu Fritter",
+                  "name": "Roasted Cajun Spiced White Fish",
                   "allergens": [
-                    "dairy",
-                    "fish",
-                    "soy",
-                    "gluten"
+                    "fish"
                   ],
                   "tags": []
                 },
                 {
-                  "name": "Katsu Sauce",
+                  "name": "BBQ Pork Baby Back Ribs",
                   "allergens": [
-                    "soy",
-                    "gluten"
+                    "pork"
                   ],
-                  "tags": [
-                    "vegan"
-                  ]
+                  "tags": []
                 },
                 {
                   "name": "Steamed Jasmine Rice",
@@ -1194,23 +1212,7 @@
                   ]
                 },
                 {
-                  "name": "Crispy Sesame Slaw",
-                  "allergens": [
-                    "sesame",
-                    "soy"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                }
-              ]
-            },
-            {
-              "station": "Eurasia",
-              "items": [
-                {
-                  "name": "Masala Spiced Jackfruit",
+                  "name": "Steamed Green Peas",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients",
@@ -1218,27 +1220,33 @@
                   ]
                 },
                 {
-                  "name": "Tandoori Spiced Fish with Cilantro Shallot Relish",
+                  "name": "Sloppy Lentils",
                   "allergens": [
-                    "dairy",
-                    "fish",
                     "soy"
                   ],
                   "tags": [
-                    "halal-ingredients"
+                    "halal-ingredients",
+                    "vegan"
                   ]
                 },
                 {
-                  "name": "Butter Chicken Curry",
-                  "allergens": [
-                    "dairy"
-                  ],
+                  "name": "Cajun Spiced Black Eyed Peas",
+                  "allergens": [],
                   "tags": [
-                    "halal-ingredients"
+                    "halal-ingredients",
+                    "vegan"
                   ]
                 },
                 {
-                  "name": "Coconut Green Beans with Crispy Onions",
+                  "name": "Saut\u00e9ed Swiss Chard",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Plain Pasta",
                   "allergens": [
                     "gluten"
                   ],
@@ -1248,57 +1256,10 @@
                   ]
                 },
                 {
-                  "name": "Roasted Brussels Sprouts",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Sauteed Yellow and Green Squash",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Steamed Basmati Rice",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Roasted Bombay Curried Potato Wedges",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Kachumber",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Cilantro Chutney",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Creamy Cauliflower Soup with Parmesan",
+                  "name": "Cheddar Cheese Sauce",
                   "allergens": [
-                    "dairy"
+                    "dairy",
+                    "soy"
                   ],
                   "tags": [
                     "halal-ingredients",
@@ -1306,10 +1267,58 @@
                   ]
                 },
                 {
-                  "name": "Moroccan Chicken and Butternut Squash Soup",
+                  "name": "Mixed Bean and Veggie Chili",
+                  "allergens": [
+                    "soy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Green Chicken Pozole",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients"
+                  ]
+                }
+              ]
+            },
+            {
+              "station": "Bistro",
+              "items": [
+                {
+                  "name": "Carbonara Bar Spaghetti",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "tags": [
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Carbonara Sauce",
+                  "allergens": [
+                    "dairy",
+                    "eggs"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Chopped Pork Belly",
+                  "allergens": [
+                    "pork"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Carbonara Bar Sliced Mushrooms",
+                  "allergens": [],
+                  "tags": [
+                    "vegan"
                   ]
                 }
               ]
@@ -1318,11 +1327,9 @@
               "station": "Americana",
               "items": [
                 {
-                  "name": "Balsamic Glazed Portabello Mushroom and Boursin Cheese Hoagie",
+                  "name": "Mango Caprese Balsamic Foccacia Sandwich",
                   "allergens": [
                     "dairy",
-                    "sesame",
-                    "soy",
                     "gluten"
                   ],
                   "tags": [
@@ -1330,17 +1337,23 @@
                   ]
                 },
                 {
-                  "name": "Fried Nashville Chicken Skin Chicharrones",
-                  "allergens": [],
-                  "tags": []
-                },
-                {
-                  "name": "Ruffles Potato Chips",
+                  "name": "Mango Chicken Salad Hoagie Sandwich",
                   "allergens": [
-                    "soy"
+                    "sesame",
+                    "soy",
+                    "gluten"
                   ],
                   "tags": [
-                    "halal-ingredients",
+                    "halal-ingredients"
+                  ]
+                },
+                {
+                  "name": "Fried Spiral Beer Battered Potatoes",
+                  "allergens": [
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": [
                     "vegan"
                   ]
                 }
@@ -1351,113 +1364,6 @@
         {
           "meal": "Dinner",
           "stations": [
-            {
-              "station": "Eurasia",
-              "items": [
-                {
-                  "name": "Lebanese Spiced Moussaka with Chickpeas",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Baked Harissa Lemon Shrimp",
-                  "allergens": [
-                    "shellfish"
-                  ],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
-                },
-                {
-                  "name": "Chicken Souvlaki with Tzatziki Sauce",
-                  "allergens": [
-                    "dairy"
-                  ],
-                  "tags": []
-                },
-                {
-                  "name": "Makhani Dal",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Roasted Eggplant with Tahini and Pomegranate",
-                  "allergens": [
-                    "sesame"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Sumac Roasted Cauliflower",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Golden Spice Roasted Sweet Potatoes",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Ancient Grain Freekeh Herb Pilaf",
-                  "allergens": [
-                    "dairy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Kachumber",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Cilantro Chutney",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Creamy Cauliflower Soup with Parmesan",
-                  "allergens": [
-                    "dairy"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Moroccan Chicken and Butternut Squash Soup",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
-                }
-              ]
-            },
             {
               "station": "Pizza/Salad Bar",
               "items": [
@@ -1470,6 +1376,15 @@
                   ]
                 },
                 {
+                  "name": "Chopped Salad with Parmesan and Red Wine Vinaigrette",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
                   "name": "Surimi Crab Salad",
                   "allergens": [
                     "dairy",
@@ -1495,12 +1410,119 @@
                   ]
                 },
                 {
-                  "name": "Buffalo Chicken Pizza",
+                  "name": "Pepperoni Pizza",
                   "allergens": [
                     "dairy",
+                    "pork",
                     "soy",
                     "gluten"
                   ],
+                  "tags": []
+                }
+              ]
+            },
+            {
+              "station": "Eurasia",
+              "items": [
+                {
+                  "name": "Mushroom and White Bean Ragout over Creamy Polenta",
+                  "allergens": [
+                    "soy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Whole Grain Dijon Mustard Roasted Chicken",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients"
+                  ]
+                },
+                {
+                  "name": "Red Wine Beef Bourguignon",
+                  "allergens": [],
+                  "tags": []
+                },
+                {
+                  "name": "Cajun Spiced Black Eyed Peas",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Ratatouille",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Buttery Braised Cabbage and Leeks with Lemon Zest",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Garlic and Dill Rice with Green Peas",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Boursin Cheese Mashed Potatoes",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Plain Pasta",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Cheddar Cheese Sauce",
+                  "allergens": [
+                    "dairy",
+                    "soy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Mixed Bean and Veggie Chili",
+                  "allergens": [
+                    "soy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Green Chicken Pozole",
+                  "allergens": [],
                   "tags": [
                     "halal-ingredients"
                   ]
@@ -1511,51 +1533,35 @@
               "station": "Bistro",
               "items": [
                 {
-                  "name": "Yellow Curry Tofu",
+                  "name": "Carbonara Bar Spaghetti",
                   "allergens": [
-                    "soy"
+                    "gluten"
                   ],
                   "tags": [
-                    "halal-ingredients",
                     "vegan"
                   ]
                 },
                 {
-                  "name": "Fried Chicken Katsu Fritter",
+                  "name": "Carbonara Sauce",
                   "allergens": [
                     "dairy",
-                    "fish",
-                    "soy",
-                    "gluten"
+                    "eggs"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Chopped Pork Belly",
+                  "allergens": [
+                    "pork"
                   ],
                   "tags": []
                 },
                 {
-                  "name": "Katsu Sauce",
-                  "allergens": [
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Steamed Jasmine Rice",
+                  "name": "Carbonara Bar Sliced Mushrooms",
                   "allergens": [],
                   "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Crispy Sesame Slaw",
-                  "allergens": [
-                    "sesame",
-                    "soy"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
                     "vegan"
                   ]
                 }
@@ -1565,11 +1571,9 @@
               "station": "Americana",
               "items": [
                 {
-                  "name": "Balsamic Glazed Portabello Mushroom and Boursin Cheese Hoagie",
+                  "name": "Mango Caprese Balsamic Foccacia Sandwich",
                   "allergens": [
                     "dairy",
-                    "sesame",
-                    "soy",
                     "gluten"
                   ],
                   "tags": [
@@ -1577,17 +1581,23 @@
                   ]
                 },
                 {
-                  "name": "Fried Nashville Chicken Skin Chicharrones",
-                  "allergens": [],
-                  "tags": []
-                },
-                {
-                  "name": "Ruffles Potato Chips",
+                  "name": "Mango Chicken Salad Hoagie Sandwich",
                   "allergens": [
-                    "soy"
+                    "sesame",
+                    "soy",
+                    "gluten"
                   ],
                   "tags": [
-                    "halal-ingredients",
+                    "halal-ingredients"
+                  ]
+                },
+                {
+                  "name": "Fried Spiral Beer Battered Potatoes",
+                  "allergens": [
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": [
                     "vegan"
                   ]
                 }
@@ -1604,186 +1614,6 @@
         {
           "meal": "Breakfast",
           "stations": [
-            {
-              "station": "Crepes",
-              "items": [
-                {
-                  "name": "Eggs",
-                  "allergens": [
-                    "eggs"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Egg Whites",
-                  "allergens": [
-                    "eggs"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Crumbled Tofu",
-                  "allergens": [
-                    "soy"
-                  ],
-                  "tags": [
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Chopped Turkey",
-                  "allergens": [],
-                  "tags": []
-                },
-                {
-                  "name": "Chopped Bell Peppers",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Chopped Onion",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Chopped Tomatoes",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Sliced Mushrooms",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Spinach",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Shredded Monterey Jack and Cheddar Cheese Blend",
-                  "allergens": [
-                    "dairy"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
-                }
-              ]
-            },
-            {
-              "station": "Salad Bar",
-              "items": [
-                {
-                  "name": "Oatmeal",
-                  "allergens": [
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Assorted Breakfast Flaky Pastries",
-                  "allergens": [
-                    "dairy",
-                    "eggs",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Assorted Muffins",
-                  "allergens": [
-                    "dairy",
-                    "eggs",
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Assorted Fruits",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Coconut Yogurt",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Plain Greek Yogurt",
-                  "allergens": [
-                    "dairy"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Strawberry Yogurt",
-                  "allergens": [
-                    "dairy"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Grapefruit",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Oat n' Honey Granola",
-                  "allergens": [
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                }
-              ]
-            },
             {
               "station": "Sweets and Treats",
               "items": [
@@ -1900,21 +1730,113 @@
               ]
             },
             {
-              "station": "Expo",
+              "station": "Crepes",
               "items": [
                 {
-                  "name": "Turmeric Scrambled Tofu and Veggie Wrap",
+                  "name": "Eggs",
                   "allergens": [
-                    "soy",
-                    "gluten"
+                    "eggs"
                   ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Egg Whites",
+                  "allergens": [
+                    "eggs"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Crumbled Tofu",
+                  "allergens": [
+                    "soy"
+                  ],
+                  "tags": [
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Chopped Turkey",
+                  "allergens": [],
+                  "tags": []
+                },
+                {
+                  "name": "Chopped Bacon",
+                  "allergens": [
+                    "pork"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Chopped Ham",
+                  "allergens": [
+                    "pork"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Chopped Bell Peppers",
+                  "allergens": [],
                   "tags": [
                     "halal-ingredients",
                     "vegan"
                   ]
                 },
                 {
-                  "name": "Ube Pancakes",
+                  "name": "Chopped Onion",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Chopped Tomatoes",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Sliced Mushrooms",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Spinach",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Shredded Monterey Jack and Cheddar Cheese Blend",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                }
+              ]
+            },
+            {
+              "station": "Expo",
+              "items": [
+                {
+                  "name": "Chocolate Marble Tea Bread French Toast",
                   "allergens": [
                     "dairy",
                     "eggs",
@@ -1923,6 +1845,15 @@
                   ],
                   "tags": [
                     "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Green Chile and Tomatillo Chilaquiles",
+                  "allergens": [
+                    "soy"
+                  ],
+                  "tags": [
+                    "vegan"
                   ]
                 },
                 {
@@ -1946,7 +1877,7 @@
                   ]
                 },
                 {
-                  "name": "Fried BBQ Spiced Cubed Potatoes",
+                  "name": "Crispy Fried Hash Brown Patties",
                   "allergens": [
                     "soy"
                   ],
@@ -1955,20 +1886,18 @@
                   ]
                 },
                 {
-                  "name": "Fried Falafel",
+                  "name": "Pork Sausage Link",
                   "allergens": [
-                    "soy"
+                    "pork"
                   ],
-                  "tags": [
-                    "vegan"
-                  ]
+                  "tags": []
                 },
                 {
-                  "name": "Chicken Sausage Link",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
+                  "name": "Bacon",
+                  "allergens": [
+                    "pork"
+                  ],
+                  "tags": []
                 },
                 {
                   "name": "Turkey Sausage Patty",
@@ -1976,6 +1905,107 @@
                     "soy"
                   ],
                   "tags": []
+                },
+                {
+                  "name": "Potato, Veggie Chorizo and Spinach Hash",
+                  "allergens": [
+                    "soy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                }
+              ]
+            },
+            {
+              "station": "Salad Bar",
+              "items": [
+                {
+                  "name": "Oatmeal",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Assorted Muffins",
+                  "allergens": [
+                    "dairy",
+                    "eggs",
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Assorted Breakfast Flaky Pastries",
+                  "allergens": [
+                    "dairy",
+                    "eggs",
+                    "gluten"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Coconut Yogurt",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Plain Greek Yogurt",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Strawberry Yogurt",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Grapefruit",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Oat n' Honey Granola",
+                  "allergens": [
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Assorted Fruits",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
                 }
               ]
             }
@@ -1985,199 +2015,8 @@
           "meal": "Lunch",
           "stations": [
             {
-              "station": "Grill",
-              "items": [
-                {
-                  "name": "Veggie Caesar Salad Wrap with Parmesan",
-                  "allergens": [
-                    "dairy",
-                    "eggs",
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Tuna Melt on Sliced French Bread",
-                  "allergens": [
-                    "dairy",
-                    "fish",
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
-                },
-                {
-                  "name": "House Fried BBQ Potato Chips",
-                  "allergens": [
-                    "soy"
-                  ],
-                  "tags": [
-                    "vegan"
-                  ]
-                }
-              ]
-            },
-            {
-              "station": "Flexitarian",
-              "items": [
-                {
-                  "name": "Veggie Pad See Ew with Beyond Tips",
-                  "allergens": [
-                    "sesame",
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Sesame Ginger Shrimp Stir Fry",
-                  "allergens": [
-                    "sesame",
-                    "shellfish",
-                    "soy"
-                  ],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
-                },
-                {
-                  "name": "Pandan Roasted Chicken",
-                  "allergens": [
-                    "shellfish",
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": []
-                },
-                {
-                  "name": "Coconut Curry Lentils",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Wok Fired Cabbage with Edamame",
-                  "allergens": [
-                    "soy"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Steamed Green Beans",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Steamed Jasmine Rice",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                }
-              ]
-            },
-            {
-              "station": "Sweets and Treats",
-              "items": [
-                {
-                  "name": "French Style Crepe",
-                  "allergens": [
-                    "dairy",
-                    "eggs",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Chocolate Chips",
-                  "allergens": [
-                    "dairy",
-                    "soy"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Whipped Topping",
-                  "allergens": [
-                    "dairy"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Powdered Sugar",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Chocolate Sauce",
-                  "allergens": [
-                    "dairy",
-                    "soy"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Crumbled Oreo Cookies",
-                  "allergens": [
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Raspberry Sauce",
-                  "allergens": [],
-                  "tags": [
-                    "vegan"
-                  ]
-                }
-              ]
-            },
-            {
               "station": "Expo",
               "items": [
-                {
-                  "name": "Egg Salad",
-                  "allergens": [
-                    "eggs",
-                    "soy"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
-                },
                 {
                   "name": "Tuna Salad",
                   "allergens": [
@@ -2194,14 +2033,24 @@
                   "tags": []
                 },
                 {
-                  "name": "Assorted Sliced Cheese",
+                  "name": "Sliced Ham",
                   "allergens": [
-                    "dairy"
+                    "pork"
                   ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
+                  "tags": []
+                },
+                {
+                  "name": "Sliced Roast Beef",
+                  "allergens": [],
+                  "tags": []
+                },
+                {
+                  "name": "Salami",
+                  "allergens": [
+                    "dairy",
+                    "pork"
+                  ],
+                  "tags": []
                 },
                 {
                   "name": "Traditional Hummus",
@@ -2211,6 +2060,16 @@
                   "tags": [
                     "halal-ingredients",
                     "vegan"
+                  ]
+                },
+                {
+                  "name": "Assorted Sliced Cheese",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
                   ]
                 },
                 {
@@ -2254,13 +2113,6 @@
                   ]
                 },
                 {
-                  "name": "Pepperoncini",
-                  "allergens": [],
-                  "tags": [
-                    "vegan"
-                  ]
-                },
-                {
                   "name": "Pickle Chips",
                   "allergens": [],
                   "tags": [
@@ -2268,7 +2120,7 @@
                   ]
                 },
                 {
-                  "name": "Country Style Marinated Olives",
+                  "name": "Pepperoncini",
                   "allergens": [],
                   "tags": [
                     "vegan"
@@ -2316,10 +2168,10 @@
               ]
             },
             {
-              "station": "Salad Bar",
+              "station": "Grill",
               "items": [
                 {
-                  "name": "Assorted Fruits",
+                  "name": "Corn Tortillas",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients",
@@ -2327,13 +2179,284 @@
                   ]
                 },
                 {
-                  "name": "Pesto Pasta Salad",
+                  "name": "Chicken Asada",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients"
+                  ]
+                },
+                {
+                  "name": "Spiced Kidney Beans with Soyrizo",
+                  "allergens": [
+                    "soy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Corn, Poblano Peppers, and Onion",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Pico de Gallo",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Spicy Salsa Molcajete",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Spicy Salsa Verde",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Lime Wedges",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Cotija Cheese",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Chopped Cilantro and Onion",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "House Fried Corn Tortilla Chips",
+                  "allergens": [],
+                  "tags": [
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Mexican Spiced Ground Beef",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients"
+                  ]
+                },
+                {
+                  "name": "Nacho Cheddar Cheese Sauce",
+                  "allergens": [
+                    "dairy",
+                    "soy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                }
+              ]
+            },
+            {
+              "station": "Flexitarian",
+              "items": [
+                {
+                  "name": "Seared Tofu with Maple Soy Glaze with Crispy Onions",
+                  "allergens": [
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Sauteed Garlic and Herb Shrimp",
+                  "allergens": [
+                    "shellfish"
+                  ],
+                  "tags": [
+                    "halal-ingredients"
+                  ]
+                },
+                {
+                  "name": "Aussie Roasted Cheesy Bacon Chicken",
+                  "allergens": [
+                    "dairy",
+                    "pork"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Sauteed Zucchini",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Neopolitan Style Eggplant with Sundried Tomatoes",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Scalloped Potatoes",
                   "allergens": [
                     "dairy",
                     "soy",
                     "gluten"
                   ],
                   "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Quinoa Pilaf",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                }
+              ]
+            },
+            {
+              "station": "Sweets and Treats",
+              "items": [
+                {
+                  "name": "French Style Crepe",
+                  "allergens": [
+                    "dairy",
+                    "eggs",
+                    "gluten"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Whipped Topping",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Powdered Sugar",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Chocolate Chips",
+                  "allergens": [
+                    "dairy",
+                    "soy"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Chocolate Sauce",
+                  "allergens": [
+                    "dairy",
+                    "soy"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Raspberry Sauce",
+                  "allergens": [],
+                  "tags": [
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Crumbled Oreo Cookies",
+                  "allergens": [
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                }
+              ]
+            },
+            {
+              "station": "Salad Bar",
+              "items": [
+                {
+                  "name": "Crispy Corn Tostada Shells",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Spicy Surimi Crab Salad",
+                  "allergens": [
+                    "dairy",
+                    "eggs",
+                    "fish",
+                    "sesame",
+                    "shellfish",
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Raw Spicy Tuna",
+                  "allergens": [
+                    "eggs",
+                    "fish",
+                    "sesame",
+                    "soy"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Honey Pineapple Cucumber Salad",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
                     "vegetarian"
                   ]
                 },
@@ -2390,20 +2513,18 @@
                   ]
                 },
                 {
-                  "name": "Cream of Asparagus Soup",
+                  "name": "Kangaroo and Kidney Bean Chili",
                   "allergens": [
                     "dairy"
                   ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
+                  "tags": []
                 },
                 {
-                  "name": "Chicken and Rice Soup",
+                  "name": "Spiced Carrot and Coconut Soup",
                   "allergens": [],
                   "tags": [
-                    "halal-ingredients"
+                    "halal-ingredients",
+                    "vegan"
                   ]
                 }
               ]
@@ -2414,89 +2535,51 @@
           "meal": "Dinner",
           "stations": [
             {
-              "station": "Grill",
-              "items": [
-                {
-                  "name": "Veggie Caesar Salad Wrap with Parmesan",
-                  "allergens": [
-                    "dairy",
-                    "eggs",
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Tuna Melt on Sliced French Bread",
-                  "allergens": [
-                    "dairy",
-                    "fish",
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
-                },
-                {
-                  "name": "House Fried BBQ Potato Chips",
-                  "allergens": [
-                    "soy"
-                  ],
-                  "tags": [
-                    "vegan"
-                  ]
-                }
-              ]
-            },
-            {
               "station": "Flexitarian",
               "items": [
                 {
-                  "name": "Fried Tofu with Mango Salsa",
-                  "allergens": [
-                    "soy"
-                  ],
-                  "tags": [
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Steamed Tilapia with Thai Chile Garlic Lime Sauce",
-                  "allergens": [
-                    "fish",
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
-                },
-                {
-                  "name": "Coconut Kai Yang Chicken",
-                  "allergens": [
-                    "fish",
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients"
-                  ]
-                },
-                {
-                  "name": "Steamed Edamame",
-                  "allergens": [
-                    "soy"
-                  ],
+                  "name": "Jackfruit and White Bean Stew",
+                  "allergens": [],
                   "tags": [
                     "halal-ingredients",
                     "vegan"
                   ]
                 },
                 {
-                  "name": "Sauteed Sugar Snap Peas",
+                  "name": "Tortilla Chipotle Lime Crusted Tilapia",
+                  "allergens": [
+                    "dairy",
+                    "fish",
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Vegemite Lamb Stew",
+                  "allergens": [
+                    "gluten"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Braised Black Beans",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Roasted Broccoli Romanesco and Cauliflower",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Roasted Mushrooms",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients",
@@ -2512,90 +2595,10 @@
                   ]
                 },
                 {
-                  "name": "Miso Roasted Potatoes",
-                  "allergens": [
-                    "soy"
-                  ],
-                  "tags": [
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Sticky Rice",
+                  "name": "Cilantro Lime Rice",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients",
-                    "vegan"
-                  ]
-                }
-              ]
-            },
-            {
-              "station": "Sweets and Treats",
-              "items": [
-                {
-                  "name": "French Style Crepe",
-                  "allergens": [
-                    "dairy",
-                    "eggs",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Chocolate Chips",
-                  "allergens": [
-                    "dairy",
-                    "soy"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Whipped Topping",
-                  "allergens": [
-                    "dairy"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Powdered Sugar",
-                  "allergens": [],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegan"
-                  ]
-                },
-                {
-                  "name": "Chocolate Sauce",
-                  "allergens": [
-                    "dairy",
-                    "soy"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Crumbled Oreo Cookies",
-                  "allergens": [
-                    "soy",
-                    "gluten"
-                  ],
-                  "tags": [
-                    "vegetarian"
-                  ]
-                },
-                {
-                  "name": "Raspberry Sauce",
-                  "allergens": [],
-                  "tags": [
                     "vegan"
                   ]
                 }
@@ -2604,17 +2607,6 @@
             {
               "station": "Expo",
               "items": [
-                {
-                  "name": "Egg Salad",
-                  "allergens": [
-                    "eggs",
-                    "soy"
-                  ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
-                },
                 {
                   "name": "Tuna Salad",
                   "allergens": [
@@ -2631,14 +2623,24 @@
                   "tags": []
                 },
                 {
-                  "name": "Assorted Sliced Cheese",
+                  "name": "Sliced Ham",
                   "allergens": [
-                    "dairy"
+                    "pork"
                   ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
+                  "tags": []
+                },
+                {
+                  "name": "Sliced Roast Beef",
+                  "allergens": [],
+                  "tags": []
+                },
+                {
+                  "name": "Salami",
+                  "allergens": [
+                    "dairy",
+                    "pork"
+                  ],
+                  "tags": []
                 },
                 {
                   "name": "Traditional Hummus",
@@ -2648,6 +2650,16 @@
                   "tags": [
                     "halal-ingredients",
                     "vegan"
+                  ]
+                },
+                {
+                  "name": "Assorted Sliced Cheese",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
                   ]
                 },
                 {
@@ -2691,13 +2703,6 @@
                   ]
                 },
                 {
-                  "name": "Pepperoncini",
-                  "allergens": [],
-                  "tags": [
-                    "vegan"
-                  ]
-                },
-                {
                   "name": "Pickle Chips",
                   "allergens": [],
                   "tags": [
@@ -2705,7 +2710,7 @@
                   ]
                 },
                 {
-                  "name": "Country Style Marinated Olives",
+                  "name": "Pepperoncini",
                   "allergens": [],
                   "tags": [
                     "vegan"
@@ -2753,10 +2758,10 @@
               ]
             },
             {
-              "station": "Salad Bar",
+              "station": "Grill",
               "items": [
                 {
-                  "name": "Assorted Fruits",
+                  "name": "Corn Tortillas",
                   "allergens": [],
                   "tags": [
                     "halal-ingredients",
@@ -2764,13 +2769,216 @@
                   ]
                 },
                 {
-                  "name": "Pesto Pasta Salad",
+                  "name": "Chicken Asada",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients"
+                  ]
+                },
+                {
+                  "name": "Spiced Kidney Beans with Soyrizo",
+                  "allergens": [
+                    "soy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Corn, Poblano Peppers, and Onion",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Pico de Gallo",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Spicy Salsa Molcajete",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Spicy Salsa Verde",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Lime Wedges",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Cotija Cheese",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Chopped Cilantro and Onion",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "House Fried Corn Tortilla Chips",
+                  "allergens": [],
+                  "tags": [
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Mexican Spiced Ground Beef",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients"
+                  ]
+                },
+                {
+                  "name": "Nacho Cheddar Cheese Sauce",
                   "allergens": [
                     "dairy",
+                    "soy"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                }
+              ]
+            },
+            {
+              "station": "Sweets and Treats",
+              "items": [
+                {
+                  "name": "French Style Crepe",
+                  "allergens": [
+                    "dairy",
+                    "eggs",
+                    "gluten"
+                  ],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Whipped Topping",
+                  "allergens": [
+                    "dairy"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Powdered Sugar",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Chocolate Chips",
+                  "allergens": [
+                    "dairy",
+                    "soy"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Chocolate Sauce",
+                  "allergens": [
+                    "dairy",
+                    "soy"
+                  ],
+                  "tags": [
+                    "vegetarian"
+                  ]
+                },
+                {
+                  "name": "Raspberry Sauce",
+                  "allergens": [],
+                  "tags": [
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Crumbled Oreo Cookies",
+                  "allergens": [
                     "soy",
                     "gluten"
                   ],
                   "tags": [
+                    "vegetarian"
+                  ]
+                }
+              ]
+            },
+            {
+              "station": "Salad Bar",
+              "items": [
+                {
+                  "name": "Crispy Corn Tostada Shells",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
+                    "vegan"
+                  ]
+                },
+                {
+                  "name": "Spicy Surimi Crab Salad",
+                  "allergens": [
+                    "dairy",
+                    "eggs",
+                    "fish",
+                    "sesame",
+                    "shellfish",
+                    "soy",
+                    "gluten"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Raw Spicy Tuna",
+                  "allergens": [
+                    "eggs",
+                    "fish",
+                    "sesame",
+                    "soy"
+                  ],
+                  "tags": []
+                },
+                {
+                  "name": "Honey Pineapple Cucumber Salad",
+                  "allergens": [],
+                  "tags": [
+                    "halal-ingredients",
                     "vegetarian"
                   ]
                 },
@@ -2827,20 +3035,18 @@
                   ]
                 },
                 {
-                  "name": "Cream of Asparagus Soup",
+                  "name": "Kangaroo and Kidney Bean Chili",
                   "allergens": [
                     "dairy"
                   ],
-                  "tags": [
-                    "halal-ingredients",
-                    "vegetarian"
-                  ]
+                  "tags": []
                 },
                 {
-                  "name": "Chicken and Rice Soup",
+                  "name": "Spiced Carrot and Coconut Soup",
                   "allergens": [],
                   "tags": [
-                    "halal-ingredients"
+                    "halal-ingredients",
+                    "vegan"
                   ]
                 }
               ]
