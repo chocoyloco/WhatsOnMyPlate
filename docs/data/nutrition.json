@@ -609,6 +609,26 @@
     "checked": "2026-09-28",
     "v": 4
   },
+  "Assorted Chips": {
+    "kind": "dish",
+    "portion": "1 oz",
+    "grams": 28,
+    "low": {
+      "cal": 150,
+      "protein": 2,
+      "carbs": 15,
+      "fat": 9
+    },
+    "high": {
+      "cal": 160,
+      "protein": 2,
+      "carbs": 16,
+      "fat": 10
+    },
+    "needs_review": false,
+    "checked": "2026-12-13",
+    "v": 4
+  },
   "Assorted Desserts": {
     "kind": "not_a_dish",
     "portion": null,
@@ -1237,6 +1257,26 @@
     },
     "needs_review": false,
     "checked": "2026-09-23",
+    "v": 4
+  },
+  "BBQ Spiced Chicken": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 140,
+    "low": {
+      "cal": 200,
+      "protein": 28,
+      "carbs": 8,
+      "fat": 6
+    },
+    "high": {
+      "cal": 260,
+      "protein": 32,
+      "carbs": 12,
+      "fat": 10
+    },
+    "needs_review": false,
+    "checked": "2026-12-13",
     "v": 4
   },
   "Baba Ghanoush": {
@@ -6930,6 +6970,26 @@
     "checked": "2026-10-18",
     "v": 4
   },
+  "Chickpea, Tomato and Vegetable Soup": {
+    "kind": "dish",
+    "portion": "1 cup",
+    "grams": 240,
+    "low": {
+      "cal": 140,
+      "protein": 6,
+      "carbs": 22,
+      "fat": 3
+    },
+    "high": {
+      "cal": 180,
+      "protein": 8,
+      "carbs": 26,
+      "fat": 5
+    },
+    "needs_review": false,
+    "checked": "2026-12-13",
+    "v": 4
+  },
   "Chickpea, Vegetable and Quinoa Scramble": {
     "kind": "dish",
     "portion": "1 scoop",
@@ -11904,6 +11964,26 @@
     "checked": "2026-09-24",
     "v": 4
   },
+  "Fried Rice": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 150,
+    "low": {
+      "cal": 200,
+      "protein": 6,
+      "carbs": 28,
+      "fat": 7
+    },
+    "high": {
+      "cal": 250,
+      "protein": 8,
+      "carbs": 32,
+      "fat": 10
+    },
+    "needs_review": false,
+    "checked": "2026-12-13",
+    "v": 4
+  },
   "Fried Shishito Peppers": {
     "kind": "dish",
     "portion": "1 scoop",
@@ -16474,6 +16554,36 @@
     "checked": "2026-11-24",
     "v": 4
   },
+  "Lobster Bisque": {
+    "kind": "dish",
+    "portion": "1 cup",
+    "grams": 240,
+    "low": {
+      "cal": 280,
+      "protein": 10,
+      "carbs": 18,
+      "fat": 18
+    },
+    "high": {
+      "cal": 340,
+      "protein": 12,
+      "carbs": 22,
+      "fat": 22
+    },
+    "needs_review": false,
+    "checked": "2026-12-13",
+    "v": 4
+  },
+  "Lobster Bisque (Available at 2pm)": {
+    "kind": "not_a_dish",
+    "portion": null,
+    "grams": null,
+    "low": null,
+    "high": null,
+    "needs_review": false,
+    "checked": "2026-12-13",
+    "v": 4
+  },
   "Lobster Bisque with Sherry": {
     "kind": "dish",
     "portion": "1 cup",
@@ -20964,6 +21074,26 @@
     },
     "needs_review": false,
     "checked": "2026-11-10",
+    "v": 4
+  },
+  "Popcorn Shrimp": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 120,
+    "low": {
+      "cal": 240,
+      "protein": 18,
+      "carbs": 16,
+      "fat": 12
+    },
+    "high": {
+      "cal": 300,
+      "protein": 20,
+      "carbs": 20,
+      "fat": 16
+    },
+    "needs_review": false,
+    "checked": "2026-12-13",
     "v": 4
   },
   "Pork Andouille Sausage": {
@@ -28094,6 +28224,26 @@
     },
     "needs_review": false,
     "checked": "2026-10-22",
+    "v": 4
+  },
+  "Steamed Kale": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 100,
+    "low": {
+      "cal": 30,
+      "protein": 3,
+      "carbs": 5,
+      "fat": 0
+    },
+    "high": {
+      "cal": 50,
+      "protein": 4,
+      "carbs": 6,
+      "fat": 2
+    },
+    "needs_review": false,
+    "checked": "2026-12-13",
     "v": 4
   },
   "Steamed Lima Bean and Vegetable Medley": {
