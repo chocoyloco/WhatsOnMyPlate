@@ -939,6 +939,26 @@
     "checked": "2026-09-24",
     "v": 4
   },
+  "BBQ Baked beans with Bacon": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 150,
+    "low": {
+      "cal": 180,
+      "protein": 8,
+      "carbs": 24,
+      "fat": 6
+    },
+    "high": {
+      "cal": 220,
+      "protein": 10,
+      "carbs": 28,
+      "fat": 8
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
+    "v": 4
+  },
   "BBQ Beef Brisket": {
     "kind": "dish",
     "portion": "1 scoop",
@@ -2627,6 +2647,26 @@
     },
     "needs_review": false,
     "checked": "2026-09-26",
+    "v": 4
+  },
+  "Beef and Pork Meatballs Marinara": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 160,
+    "low": {
+      "cal": 240,
+      "protein": 18,
+      "carbs": 8,
+      "fat": 14
+    },
+    "high": {
+      "cal": 300,
+      "protein": 22,
+      "carbs": 12,
+      "fat": 18
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
     "v": 4
   },
   "Beef and Pork Meatballs with Brown Gravy": {
@@ -5289,6 +5329,26 @@
     "checked": "2026-09-25",
     "v": 4
   },
+  "Caramel Pancakes": {
+    "kind": "dish",
+    "portion": "2 pancakes",
+    "grams": 180,
+    "low": {
+      "cal": 380,
+      "protein": 8,
+      "carbs": 56,
+      "fat": 14
+    },
+    "high": {
+      "cal": 450,
+      "protein": 10,
+      "carbs": 62,
+      "fat": 18
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
+    "v": 4
+  },
   "Caramel Sauce": {
     "kind": "topping",
     "portion": "2 tbsp",
@@ -5967,6 +6027,26 @@
     },
     "needs_review": false,
     "checked": "2026-09-30",
+    "v": 4
+  },
+  "Cheesy Potato Chowder": {
+    "kind": "dish",
+    "portion": "1 cup",
+    "grams": 240,
+    "low": {
+      "cal": 220,
+      "protein": 10,
+      "carbs": 24,
+      "fat": 10
+    },
+    "high": {
+      "cal": 280,
+      "protein": 12,
+      "carbs": 28,
+      "fat": 14
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
     "v": 4
   },
   "Cheesy Sourdough Garlic Toast": {
@@ -10774,6 +10854,26 @@
     "checked": "2026-11-12",
     "v": 4
   },
+  "Egg, Ham, and Cheese English Muffin Sandwich": {
+    "kind": "dish",
+    "portion": "1 sandwich",
+    "grams": 160,
+    "low": {
+      "cal": 320,
+      "protein": 16,
+      "carbs": 28,
+      "fat": 14
+    },
+    "high": {
+      "cal": 380,
+      "protein": 18,
+      "carbs": 32,
+      "fat": 18
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
+    "v": 4
+  },
   "Egg, Plantain, and Black Bean Scramble": {
     "kind": "dish",
     "portion": "1 scoop",
@@ -11662,6 +11762,26 @@
     },
     "needs_review": false,
     "checked": "2026-10-30",
+    "v": 4
+  },
+  "Fried Falafel with Tahini and Pickled Red Onions": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 140,
+    "low": {
+      "cal": 280,
+      "protein": 10,
+      "carbs": 24,
+      "fat": 16
+    },
+    "high": {
+      "cal": 340,
+      "protein": 12,
+      "carbs": 28,
+      "fat": 20
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
     "v": 4
   },
   "Fried Green Tomatoes with Alabama Sauce": {
@@ -14834,6 +14954,46 @@
     "checked": "2026-11-17",
     "v": 4
   },
+  "Honey Dijon Sesame Rice Noodle Salad": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 150,
+    "low": {
+      "cal": 240,
+      "protein": 6,
+      "carbs": 32,
+      "fat": 10
+    },
+    "high": {
+      "cal": 300,
+      "protein": 8,
+      "carbs": 38,
+      "fat": 14
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
+    "v": 4
+  },
+  "Honey Hoisin Roasted Tilapia": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 140,
+    "low": {
+      "cal": 200,
+      "protein": 28,
+      "carbs": 6,
+      "fat": 8
+    },
+    "high": {
+      "cal": 260,
+      "protein": 32,
+      "carbs": 10,
+      "fat": 12
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
+    "v": 4
+  },
   "Honey Miso Glazed Fish with Mango Slaw": {
     "kind": "dish",
     "portion": "1 scoop",
@@ -14872,6 +15032,26 @@
     },
     "needs_review": false,
     "checked": "2026-11-25",
+    "v": 4
+  },
+  "Honey Mustard Glazed Salmon": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 140,
+    "low": {
+      "cal": 280,
+      "protein": 28,
+      "carbs": 8,
+      "fat": 14
+    },
+    "high": {
+      "cal": 340,
+      "protein": 32,
+      "carbs": 12,
+      "fat": 18
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
     "v": 4
   },
   "Honey Mustard Glazed Salmon with Cara Cara Orange Salsa": {
@@ -16092,6 +16272,26 @@
     },
     "needs_review": false,
     "checked": "2026-11-09",
+    "v": 4
+  },
+  "Kielbasa Sausage with Peppers and Onions": {
+    "kind": "dish",
+    "portion": "1 link with vegetables",
+    "grams": 160,
+    "low": {
+      "cal": 280,
+      "protein": 14,
+      "carbs": 8,
+      "fat": 20
+    },
+    "high": {
+      "cal": 340,
+      "protein": 16,
+      "carbs": 12,
+      "fat": 26
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
     "v": 4
   },
   "Kimchi and Garlic Fried Rice": {
@@ -18465,6 +18665,26 @@
     "checked": "2026-10-05",
     "v": 4
   },
+  "Moroccan Lentil and Beef Soup": {
+    "kind": "dish",
+    "portion": "1 cup",
+    "grams": 240,
+    "low": {
+      "cal": 200,
+      "protein": 14,
+      "carbs": 22,
+      "fat": 6
+    },
+    "high": {
+      "cal": 260,
+      "protein": 16,
+      "carbs": 26,
+      "fat": 10
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
+    "v": 4
+  },
   "Moroccan Spiced Corn Ribs": {
     "kind": "dish",
     "portion": "1 scoop",
@@ -20836,6 +21056,26 @@
     "checked": "2026-09-30",
     "v": 4
   },
+  "Plant Based Buttery Corn on the Cob": {
+    "kind": "dish",
+    "portion": "1 ear",
+    "grams": 140,
+    "low": {
+      "cal": 160,
+      "protein": 4,
+      "carbs": 20,
+      "fat": 8
+    },
+    "high": {
+      "cal": 210,
+      "protein": 5,
+      "carbs": 24,
+      "fat": 12
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
+    "v": 4
+  },
   "Plant Based Caesar Salad": {
     "kind": "dish",
     "portion": "1 cup",
@@ -22246,6 +22486,26 @@
     "checked": "2026-09-27",
     "v": 4
   },
+  "Roasted Asparagus": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 100,
+    "low": {
+      "cal": 60,
+      "protein": 4,
+      "carbs": 6,
+      "fat": 3
+    },
+    "high": {
+      "cal": 100,
+      "protein": 5,
+      "carbs": 8,
+      "fat": 6
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
+    "v": 4
+  },
   "Roasted Balsamic Glazed Tofu": {
     "kind": "dish",
     "portion": "1 scoop",
@@ -22526,6 +22786,26 @@
     "checked": "2026-09-25",
     "v": 4
   },
+  "Roasted Brown Sugar Glazed Kabocha Squash": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 120,
+    "low": {
+      "cal": 100,
+      "protein": 1,
+      "carbs": 18,
+      "fat": 4
+    },
+    "high": {
+      "cal": 140,
+      "protein": 2,
+      "carbs": 22,
+      "fat": 6
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
+    "v": 4
+  },
   "Roasted Brussel Sprouts with Pomegranate Seeds": {
     "kind": "dish",
     "portion": "1 scoop",
@@ -22784,6 +23064,26 @@
     },
     "needs_review": false,
     "checked": "2026-10-04",
+    "v": 4
+  },
+  "Roasted Chicken Asada": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 140,
+    "low": {
+      "cal": 220,
+      "protein": 32,
+      "carbs": 2,
+      "fat": 10
+    },
+    "high": {
+      "cal": 280,
+      "protein": 36,
+      "carbs": 4,
+      "fat": 14
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
     "v": 4
   },
   "Roasted Chicken Teriyaki": {
@@ -26146,6 +26446,26 @@
     "checked": "2026-10-06",
     "v": 4
   },
+  "Shrimp Scampi with White Wine": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 130,
+    "low": {
+      "cal": 160,
+      "protein": 22,
+      "carbs": 4,
+      "fat": 7
+    },
+    "high": {
+      "cal": 220,
+      "protein": 26,
+      "carbs": 6,
+      "fat": 11
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
+    "v": 4
+  },
   "Shrimp Shrimp  Zarandiado": {
     "kind": "dish",
     "portion": "1 scoop",
@@ -29264,6 +29584,26 @@
     },
     "needs_review": false,
     "checked": "2026-09-25",
+    "v": 4
+  },
+  "Sweet Chili Veggie Chik'n": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 140,
+    "low": {
+      "cal": 200,
+      "protein": 16,
+      "carbs": 16,
+      "fat": 8
+    },
+    "high": {
+      "cal": 260,
+      "protein": 18,
+      "carbs": 20,
+      "fat": 12
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
     "v": 4
   },
   "Sweet Potato Casserole with Marshmallows": {
@@ -33015,6 +33355,26 @@
     },
     "needs_review": false,
     "checked": "2026-09-28",
+    "v": 4
+  },
+  "Yucatan Roasted Chicken with Orange Guajillo Glaze": {
+    "kind": "dish",
+    "portion": "1 scoop",
+    "grams": 140,
+    "low": {
+      "cal": 240,
+      "protein": 32,
+      "carbs": 6,
+      "fat": 10
+    },
+    "high": {
+      "cal": 300,
+      "protein": 36,
+      "carbs": 10,
+      "fat": 14
+    },
+    "needs_review": false,
+    "checked": "2026-12-16",
     "v": 4
   },
   "Yucca Fries": {
